@@ -9,7 +9,8 @@ echo "== Go =="
 go run go/hello.go
 
 echo "== Kotlin =="
-kotlinc kotlin/Hello.kt -include-runtime -d kotlin/hello.jar && java -jar kotlin/hello.jar
+kotlinc kotlin/Hello.kt -include-runtime -d kotlin/hello.jar
+java -jar kotlin/hello.jar
 
 echo "== TypeScript =="
 npx --yes tsx typescript/hello.ts

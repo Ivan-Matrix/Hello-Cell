@@ -14,3 +14,8 @@ macOS 可以直接：`brew install openjdk go kotlin node`
 - Windows：双击 `run.bat`
 
 第一次运行 TypeScript 需要联网下载 `tsx`。Kotlin 编译会慢一些，属于正常现象。
+
+## 运行输出
+
+<!-- OUTPUT:START -->
+<!-- OUTPUT:END -->
