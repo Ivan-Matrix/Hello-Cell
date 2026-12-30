@@ -1,0 +1,20 @@
+
+# Go
+go/** -linguist-vendored
+go/** -linguist-generated
+go/** -linguist-documentation
+
+# Java
+java/** -linguist-vendored
+java/** -linguist-generated
+java/** -linguist-documentation
+
+# Kotlin
+kotlin/** -linguist-vendored
+kotlin/** -linguist-generated
+kotlin/** -linguist-documentation
+
+# TypeScript
+typescript/** -linguist-vendored
+typescript/** -linguist-generated
+typescript/** -linguist-documentation
